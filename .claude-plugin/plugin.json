@@ -1,0 +1,19 @@
+{
+  "name": "flow-house",
+  "displayName": "Flow House",
+  "version": "1.1.1",
+  "description": "Email and SMS marketing for your online store, from a conversation. See what sold and why, find the right customers, plan the month, and get campaigns ready as drafts in your brand.",
+  "author": {
+    "name": "Flow House",
+    "email": "hello@flowhouse.app",
+    "url": "https://flowhouse.app"
+  },
+  "homepage": "https://flowhouse.app/email-marketing-with-claude",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["email marketing", "sms marketing", "ecommerce", "shopify", "campaigns", "newsletter", "automations"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://flowhouse.app/email-marketing-with-claude",
+  "supportUrl": "https://flowhouse.app/email-marketing-with-claude",
+  "privacyPolicyUrl": "https://flowhouse.app/privacy",
+  "termsOfServiceUrl": "https://flowhouse.app/terms"
+}
