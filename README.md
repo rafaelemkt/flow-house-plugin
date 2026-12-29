@@ -1,4 +1,4 @@
-![Flow House](.claude-plugin/icon.png)
+![Flow House](icon.png)
 
 # Flow House
 
