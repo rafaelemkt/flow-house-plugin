@@ -39,5 +39,5 @@ Keep it short. Leave out any part that has nothing new to say.
 | Something to teach | The problem, the steps or the mistake to avoid, the product that helps, the button |
 | Proof | One customer's words, the before and after, the product, the button |
 | A date | Why this date matters to the reader, the gift by price or by person, the last day to order |
-| Someone who went quiet | A `letter`: short, from a person, one question or one gift, one link |
+| Someone who went quiet | A `letter`: short, from a person, one question or one gift, one place to click |
 | Thank you | A `letter`: what the store did with their help, no discount needed |

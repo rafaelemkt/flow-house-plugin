@@ -11,13 +11,13 @@ Find what stops the store from sending or makes its emails weaker, and fix what 
 
 1. Call `get_store` for the overview, and `get_sending_setup` for the sender, the domains and the number for texts.
 2. Call `get_brand` and read it as a new customer would. Is it clear what the store sells, how it talks, and what it promises?
-3. Give a short list: what is ready, what is missing, and what to do first. Put the most important on top. Each item that is done inside Flow House goes with its link.
+3. Give a short list: what is ready, what is missing, and what to do first. Put the most important on top. Each item that is done inside Flow House goes with where to open it.
 4. Offer to do now what can be done from here.
 
 ## What can be done from here
 
 - The voice, the description, the facts, the promises and the colors: `update_brand`. Each field replaces what was there, so bring what should stay.
-- A photo from the store's own site: `add_image`, with the address of the image. Only photos the store has the right to use.
+- A photo from the store's own site: `add_image`. Only photos the store has the right to use.
 - A product that is not in the brand: find it with `list_products`.
 - The first campaigns, flows and pop-ups: offer the write-email, create-flow and create-popup skills.
 
@@ -30,10 +30,10 @@ When the person says it is done, call `set_up_domain` again with the same domain
 ## Rules
 
 - Facts and promises come from the person or from the store's site. Never write one that sounds good and nobody confirmed.
-- The business address in the footer is required by law. The person types it in Flow House.
+- By law, the footer says where the business is. The person types that in Flow House.
 - The plan and the payment are changed only by the person, in Flow House.
 - Answer in the language the person is using. Write the brand texts in the language that `get_brand` returns.
 
-If an answer says that this connection does not have a permission yet, give the person the link that came with it, say what turning it on allows, and go on with what can be done without it.
+If an answer says that this connection does not have a permission yet, show the person where to turn it on, which came with the answer. Say what it allows, and go on with what can be done without it.
 
-If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. An account is free at https://flowhouse.app/signup.
+If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. Someone who has no account yet can create one for free on the Flow House site.

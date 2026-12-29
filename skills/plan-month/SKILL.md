@@ -34,10 +34,10 @@ Then ask what to change, and wait for the answer. Do not create anything yet.
 
 1. Create the drafts one at a time, with `create_email_draft` or `create_sms_draft`. Put the day in `planned_for`, and use the name that is in the plan.
 2. Follow the write-email and write-text skills for the texts.
-3. Finish with a list: the day, the name and the link of each draft. Say that nothing was scheduled, and ask if you should schedule them. If yes, follow the send-campaign skill, with a yes for each one.
+3. Finish with a list: the day and the name of each draft, and where to open it. Say that nothing was scheduled, and ask if you should schedule them. If yes, follow the send-campaign skill, with a yes for each one.
 
 If a draft fails, say which one and why, and go on with the others.
 
 Answer in the language the person is using. Write the campaigns in the language that `get_brand` returns.
 
-If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. An account is free at https://flowhouse.app/signup.
+If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. Someone who has no account yet can create one for free on the Flow House site.

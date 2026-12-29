@@ -13,7 +13,7 @@ One offer, one request, and as few words as possible.
 2. Call `get_brand` for the photos, the facts and the voice, and `list_coupons` for the coupons that exist.
 3. Agree on what people get for signing up. Never invent a discount. For a code that is different for each person, use one from `list_coupons`, or offer to make one with `create_coupon`.
 4. Create it with `create_popup`. It is created turned off.
-5. Give the person the link in `see_it`, which opens their own site with the pop-up, and is only for who has the link. Read `to_review` and say what still needs a check.
+5. Give the person what came in `see_it`: it opens their own site with the pop-up, before anybody else can see it. Read `to_review` and say what still needs a check.
 6. Ask if you should put it on the site. If yes, use `set_popup_status`: the first call only says what would happen, and the second one takes the `confirm` code, after a clear yes.
 7. Check with `list_flows` if a welcome flow is waiting for who signs up. If there is none, offer to create one that delivers what the pop-up promised.
 
@@ -32,6 +32,6 @@ Open it with `get_popup`, which gives the codes of the blocks, and change it wit
 
 Write it in the language that `get_brand` returns. Talk with the person in the language they are using.
 
-If an answer says that this connection does not have a permission yet, give the person the link that came with it, say what turning it on allows, and go on with what can be done without it.
+If an answer says that this connection does not have a permission yet, show the person where to turn it on, which came with the answer. Say what it allows, and go on with what can be done without it.
 
-If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. An account is free at https://flowhouse.app/signup.
+If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. Someone who has no account yet can create one for free on the Flow House site.

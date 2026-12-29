@@ -39,6 +39,6 @@ With fewer than 100 messages sent in a flow, say that there is little data and j
 - Use only facts from `get_brand` in the texts you suggest.
 - Answer in the language the person is using, and write the messages in the language that `get_brand` returns.
 
-If an answer says that this connection does not have a permission yet, give the person the link that came with it, say what turning it on allows, and go on with what can be done without it.
+If an answer says that this connection does not have a permission yet, show the person where to turn it on, which came with the answer. Say what it allows, and go on with what can be done without it.
 
-If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. An account is free at https://flowhouse.app/signup.
+If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. Someone who has no account yet can create one for free on the Flow House site.

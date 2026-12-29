@@ -44,6 +44,6 @@ Adjust the days to what the store sells. Coffee runs out in a month, and a sofa 
 
 Open it with `get_flow`, which gives an id to every step. Use `update_flow_message` for one email or text, and `update_flow` for the start, the waits, the splits or the order of the steps. In a flow that is on, a change is live at once, so the tool asks for a yes first.
 
-If an answer says that this connection does not have a permission yet, give the person the link that came with it, say what turning it on allows, and go on with what can be done without it.
+If an answer says that this connection does not have a permission yet, show the person where to turn it on, which came with the answer. Say what it allows, and go on with what can be done without it.
 
-If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. An account is free at https://flowhouse.app/signup.
+If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. Someone who has no account yet can create one for free on the Flow House site.

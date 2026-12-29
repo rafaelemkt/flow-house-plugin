@@ -34,11 +34,11 @@ Adjust the days to what the store sells. Coffee runs out in a month, and a sofa 
 
 ## Rules
 
-- These tools give totals. If the person wants to see who the people are, give the link of the segment, which opens the list in Flow House.
+- These tools give totals. If the person wants to see who the people are, send them to the segment in Flow House, where the list is.
 - A segment updates by itself: people enter and leave as they fit. Say this when you save one.
 - Saving a segment contacts nobody.
 - Answer in the language the person is using, and name the segment in it too.
 
-If an answer says that this connection does not have a permission yet, give the person the link that came with it, say what turning it on allows, and go on with what can be done without it.
+If an answer says that this connection does not have a permission yet, show the person where to turn it on, which came with the answer. Say what it allows, and go on with what can be done without it.
 
-If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. An account is free at https://flowhouse.app/signup.
+If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. Someone who has no account yet can create one for free on the Flow House site.
