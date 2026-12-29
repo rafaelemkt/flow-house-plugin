@@ -15,6 +15,8 @@ Turn a question in plain words into a group of people the store can write to.
 4. If the person asked for a segment, or agrees to one, save it with `create_segment`, with a name that says who they are.
 5. Suggest what to send to them, and offer to write it.
 
+To change one that exists, use `update_segment`. If a flow or a scheduled campaign uses it, the change decides who gets those messages, so the tool asks for a yes first. For a fixed group, which people join by a pop-up or a flow and stay in, use `create_list`. `delete_item` deletes a list or segment that nothing uses, after a yes.
+
 If the count is zero, loosen one condition at a time and say which one was emptying the group.
 
 ## Groups worth knowing
@@ -32,9 +34,11 @@ Adjust the days to what the store sells. Coffee runs out in a month, and a sofa 
 
 ## Rules
 
-- The connection gives totals only. Names, emails and phone numbers stay in Flow House. If the person wants the list of people, give the link of the segment.
+- These tools give totals. If the person wants to see who the people are, give the link of the segment, which opens the list in Flow House.
 - A segment updates by itself: people enter and leave as they fit. Say this when you save one.
 - Saving a segment contacts nobody.
 - Answer in the language the person is using, and name the segment in it too.
+
+If an answer says that this connection does not have a permission yet, give the person the link that came with it, say what turning it on allows, and go on with what can be done without it.
 
 If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. An account is free at https://flowhouse.app/signup.

@@ -25,6 +25,6 @@ A text is read in seconds and costs per message. Say one thing, and make it easy
 
 Example: "Copperjay: the Saturday roast is back. Order by Thursday, 5 pm, and it ships fresh. yourstore.com/roast Reply STOP to opt out."
 
-Never say the text was sent or scheduled. It is a draft, and the owner sends it in Flow House. Answer in the language the person is using, and write the text in the language that `get_brand` returns.
+It is saved as a draft, and nothing goes out. When the person wants to schedule or send it, follow the send-campaign skill. Answer in the language the person is using, and write the text in the language that `get_brand` returns.
 
 If the Flow House tools are not available, say that Flow House still needs to be connected: in Claude, open Plugins, open Flow House, and connect it in the Connectors tab. An account is free at https://flowhouse.app/signup.
