@@ -17,6 +17,8 @@ Run the email and SMS marketing of your online store from a conversation. Ask ho
 | "Make a pop-up with 10% off the first order" | A pop-up in the look of your brand, and a link to see it on your site |
 | "Who bought twice and went quiet?" | How many people they are, and a segment if you want to keep it |
 | "What is wrong with my automations?" | A review of your flows and pop-ups, and the fixes you agree with |
+| "Put a free shipping strip in all my flows until Sunday" | A strip in every email of your automations after your yes, which comes out by itself on Sunday |
+| "My coupon changed. Fix it everywhere" | Every place where it is written, with the before and after, and the change made after your yes |
 | "What is missing before I can send?" | A short list, with the records your domain still needs |
 
 The numbers and what Claude makes show up as cards in the conversation: your sales with a chart, the steps of a flow, and the email the way your customers will see it.
