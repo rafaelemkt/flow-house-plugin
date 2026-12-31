@@ -32,7 +32,7 @@ Then ask what to change, and wait for the answer. Do not create anything yet.
 
 ## After the person approves
 
-1. Create the drafts one at a time, with `create_email_draft` or `create_sms_draft`. Put the day in `planned_for`, and use the name that is in the plan.
+1. Create the drafts one at a time, with `create_email_draft` or `create_sms_draft`. Put the day in `planned_for`, and use the name that is in the plan. If `get_brand` brought `email_kinds`, put the kind of each email in `kind`.
 2. Follow the write-email and write-text skills for the texts.
 3. Finish with a list: the day and the name of each draft, and where to open it. Say that nothing was scheduled, and ask if you should schedule them. If yes, follow the send-campaign skill, with a yes for each one.
 
