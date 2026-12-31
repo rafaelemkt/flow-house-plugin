@@ -20,6 +20,7 @@ Give the owner a report that takes a minute to read and ends in one thing to do.
 
 - Start with one sentence that answers the question: up or down, by how much, and the main reason.
 - `get_results` also draws a card in the conversation, with the sales, the chart of the days, the clicks and what sold the most. The person already sees it, so do not repeat those numbers. Follow it with a small table of what the card does not show, with this period, the period before and the change: emails sent, click rate, open rate, unsubscribe rate, people who left the list.
+- `next_to_other_stores` puts the clicks and orders of the store next to the average online store. When the person asks if the numbers are good, answer with it. Otherwise, bring it up only when something is below the average, in one line.
 - In a place without cards, start the table with store sales, sales from Flow House, share of the store's sales and people who joined the list.
 - **What sold**: up to three lines. Each one has the name, the money it brought and why it worked.
 - **What needs care**: up to three lines.
