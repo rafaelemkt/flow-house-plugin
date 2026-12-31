@@ -19,6 +19,7 @@ Run the email and SMS marketing of your online store from a conversation. Ask ho
 | "What is wrong with my automations?" | A review of your flows and pop-ups, and the fixes you agree with |
 | "Put a free shipping strip in all my flows until Sunday" | A strip in every email of your automations after your yes, which comes out by itself on Sunday |
 | "My coupon changed. Fix it everywhere" | Every place where it is written, with the before and after, and the change made after your yes |
+| "Copy my welcome flow to my other store" | A draft in the other store, with its own logo, colors and photos, and a list of what to check there. For people who look after more than one store |
 | "What is missing before I can send?" | A short list, with the records your domain still needs |
 
 The numbers and what Claude makes show up as cards in the conversation: your sales with a chart, the steps of a flow, and the email the way your customers will see it.

@@ -9,7 +9,7 @@ Build the automation turned off, show it, and turn it on only when the owner say
 
 ## Steps
 
-1. Call `list_flows`. If there is already a flow for the same moment, offer to improve it instead of making a second one.
+1. Call `list_flows`. If there is already a flow for the same moment, offer to improve it instead of making a second one. When the person looks after more than one store and another of them already has a good flow for this, offer `copy_to_store`: it arrives as a draft, with the brand of the new store.
 2. Call `get_brand` for the facts, the products, the photos and the voice. When the flow starts with a tag, a list, a segment or an event of the store, or only for one collection, call `describe_audience` too, because it has their exact names.
 3. Tell the person the plan in a few lines: what starts it, each message, and the waits. Ask if it is right. If the person already described all of it, go on.
 4. Create it with `create_flow`. Follow the write-email and write-text skills for the messages.

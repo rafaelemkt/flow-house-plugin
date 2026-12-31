@@ -28,7 +28,7 @@ One yes is for one campaign. A yes for a plan, for a draft or for another messag
 - `cancel_campaign` brings a scheduled campaign back to a draft. In one that is going out right now, it stops what did not leave yet.
 - `schedule_campaign` also moves one that is already scheduled.
 - `delete_item` deletes a draft, after a yes. It stays in the trash of the store for 30 days, and the person can bring it back from there.
-- To send something again to other people, use `copy_campaign`.
+- To send something again to other people, use `copy_campaign`. To take it to another store of the same person, use `copy_to_store`.
 
 ## When it does not send
 
