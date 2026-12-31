@@ -9,7 +9,7 @@ Turn a question in plain words into a group of people the store can write to.
 
 ## Steps
 
-1. Call `describe_audience` once. It says which tags, countries, products, lists, campaigns and own data exist, and the exact values that conditions accept.
+1. Call `describe_audience` once. It says which tags, countries, states, cities, products, collections, lists, campaigns and own data exist, and the exact values that conditions accept.
 2. Turn the question into conditions and check the size with `count_people`. If a word has more than one meaning ("inactive", "good customers"), choose the most useful one, say which you chose, and go on.
 3. Reply with the number of people, how many of them accept emails, and the conditions in plain words.
 4. If the person asked for a segment, or agrees to one, save it with `create_segment`, with a name that says who they are.
@@ -29,6 +29,7 @@ If the count is zero, loosen one condition at a time and say which one was empty
 | Almost bought | Started a checkout or a cart in the last 14 days, with no order after it |
 | New people | Joined in the last 7 days |
 | One order only | Bought once, more than 45 days ago |
+| Fans of a collection | Bought or looked at anything from it in the last 90 days |
 
 Adjust the days to what the store sells. Coffee runs out in a month, and a sofa does not.
 

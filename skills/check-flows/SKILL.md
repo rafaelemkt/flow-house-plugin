@@ -35,6 +35,7 @@ With fewer than 100 messages sent in a flow, say that there is little data and j
 ## Rules
 
 - Change something only after the person agrees with it. Then use `update_flow_message` for one email or text, `update_flow` for the waits, the splits or the start, and `update_popup` for a pop-up. What is missing is made with the create-flow and create-popup skills.
+- When only one message is the problem, it can be turned off alone, with `off` in `update_flow_message`: people pass through it, and the rest of the flow goes on. Offer this before pausing the whole flow.
 - A change in a flow that is on is live at once. The tool says what would change and brings a code: show it, wait for a yes, and call again with `confirm`.
 - Use only facts from `get_brand` in the texts you suggest.
 - Answer in the language the person is using, and write the messages in the language that `get_brand` returns.
